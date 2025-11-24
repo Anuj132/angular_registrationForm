@@ -1,0 +1,32 @@
+{
+  "registerUsers": [
+    {
+      "id": "5448",
+      "name": "Rohit",
+      "password": "tdse345",
+      "email": "sdgfs@fg.com",
+      "pin": 90123
+    },
+    {
+      "id": "5709",
+      "name": "Anurag",
+      "password": "asfdsd",
+      "email": "adf@dfg.com",
+      "pin": 45790
+    },
+    {
+      "id": "14620",
+      "name": "Akshit",
+      "password": "anuj@1234",
+      "email": "sadfs@gfh.com",
+      "pin": 546446
+    },
+    {
+      "id": "57010",
+      "name": "sanju",
+      "password": "asfdsd",
+      "email": "adf@dfg.com",
+      "pin": 45790
+    }
+  ]
+}

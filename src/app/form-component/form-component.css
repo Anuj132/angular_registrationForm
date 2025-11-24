@@ -1,0 +1,20 @@
+/* Light blue background reused for header and button */
+.bg-lightblue {
+  background-color: #87CEFA; /* Light Sky Blue */
+}
+
+/* Button styling */
+.btn-submit {
+  color: black;              /* White text */
+  font-size: 14px;          /* Readable size */
+  border: none;
+}
+
+.btn-submit:hover {
+  background-color: #6cb6e0; /* Slightly darker on hover */
+}
+.form-card {
+  width: 500px;       /* doubled from 400px */
+  border-radius: 8px;
+  overflow: hidden;
+}

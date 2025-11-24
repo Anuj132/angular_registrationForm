@@ -1,0 +1,9 @@
+.bg-lightblue {
+  background-color: #87CEFA; /* Light Sky Blue */
+}
+
+
+.card-table {
+  display: flex;
+  justify-content: center;
+}

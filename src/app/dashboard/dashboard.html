@@ -1,0 +1,31 @@
+<div class="d-flex justify-content-center align-items-center" style="margin-top:10%">
+    <div class="card form-card shadow-lg">
+        <!-- Header -->
+        <div class="card-header text-center bg-lightblue">
+            <h3 class="form-title" *ngIf="teamData">Welcome {{teamData.name}}!</h3>
+        </div>
+        
+        <table class="table table-bordered text-center">
+            <thead class="table-light">
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Pin Code</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngIf="teamData">
+                    <td>{{teamData.name}}</td>
+                    <td>{{teamData.email}}</td>
+                    <td>{{teamData.pin}}</td>
+                    <td>
+                        <button class="btn btn-primary btn-sm" (click)="update()">Update</button>
+                        <button class="btn btn-danger btn-sm" (click)="deleteTeam()">Delete</button>
+                        <button class="btn btn-secondary btn-sm" (click)="logout()">Logout</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>

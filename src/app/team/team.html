@@ -1,0 +1,27 @@
+<div class="card text-center" *ngIf="isGetAllTeam">
+  <div class="card-body card-table d-flex justify-content-center">
+    <div>
+      <h3 class="text-center mb-3 bg-lightblue" style="padding: 10px; border-radius: 5px;">
+        Teams Register
+      </h3>
+      <table class="table table-bordered table-striped">
+        <thead>
+          <tr>
+            <th>id</th>
+            <th>name</th>
+            <th>email</th>
+            <th>pin</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let team of teams">
+            <td>{{team.id}}</td>
+            <td>{{team.name}}</td>
+            <td>{{team.email}}</td>
+            <td>{{team.pin}}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

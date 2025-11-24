@@ -1,0 +1,6 @@
+.carousel-item img {
+  width: 100%;
+  max-height: 400px;   /* or any height you prefer */
+  object-fit: contain; /* show entire image */
+  background-color: #000; /* optional: fills empty space */
+}
